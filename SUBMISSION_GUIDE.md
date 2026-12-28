@@ -71,7 +71,7 @@ A local Ollama running on your laptop is not available to Render. To use LLMs in
 4. Environment variables:
    - `PYTHON_VERSION` = `3.11.11`
    - `LLM_PROVIDER` = `gemini`
-   - `LLM_MODEL` = `gemini-2.5-flash-lite` (or supported equivalent)
+   - `LLM_MODEL` = `gemini-3.5-flash-lite` (or supported equivalent)
    - `GEMINI_API_KEY` = your private key
 5. Deploy. Open the Render URL shown by Render. Test the same four key queries and make sure the footer is **gemini**, not fallback. Check `/docs`. Verify in a private browser window without logging in. Cold starts can take time on a free instance.
 

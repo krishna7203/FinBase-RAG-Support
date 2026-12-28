@@ -69,7 +69,7 @@ Set environment variables in your shell or deployment dashboard; `.env.example` 
 | Variable | Default | Purpose |
 |---|---|---|
 | LLM_PROVIDER | extractive | `ollama`, `gemini`, or offline `extractive` |
-| LLM_MODEL | qwen2.5:3b for Ollama; gemini-2.5-flash-lite for Gemini | Model ID; set to an available model |
+| LLM_MODEL | qwen2.5:3b for Ollama; gemini-3.5-flash-lite for Gemini | Model ID; set to an available model |
 | OLLAMA_URL | http://127.0.0.1:11434 | Ollama server address (trusted server only) |
 | GEMINI_API_KEY | unset | Required only for Gemini; keep secret |
 | LLM_TIMEOUT | 75 | Provider request timeout, seconds |

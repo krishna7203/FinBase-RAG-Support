@@ -107,7 +107,7 @@ def get_retriever():
 
 def config():
     provider = os.getenv("LLM_PROVIDER", "extractive").strip().lower()
-    defaults = {"ollama":"qwen2.5:3b", "gemini":"gemini-2.5-flash-lite", "extractive":"TF-IDF evidence"}
+    defaults = {"ollama":"qwen2.5:3b", "gemini":"gemini-3.5-flash-lite", "extractive":"TF-IDF evidence"}
     if provider not in defaults: raise ValueError("LLM_PROVIDER must be ollama, gemini, or extractive")
     return provider, os.getenv("LLM_MODEL", defaults[provider])
 
@@ -206,7 +206,7 @@ def answer_question(question, previous_question="", *, provider=None, retriever=
     t=time.perf_counter()
     configured, model=config()
     provider=provider or configured
-    if provider!=configured: model={"ollama":"qwen2.5:3b","gemini":"gemini-2.5-flash-lite","extractive":"TF-IDF evidence"}[provider]
+    if provider!=configured: model={"ollama":"qwen2.5:3b","gemini":"gemini-3.5-flash-lite","extractive":"TF-IDF evidence"}[provider]
     retriever = retriever or get_retriever()
     query=rewrite_query(question,previous_question)
     hits=retriever.search(query)
