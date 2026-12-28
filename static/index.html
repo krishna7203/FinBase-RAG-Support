@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FinBase | Policy Support</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/app.js" defer></script>
+</head><body>
+<div class="shell">
+<aside class="sidebar">
+  <a href="/" class="brand"><span class="brandmark">F</span><div>FinBase <small>Policy Support</small></div></a>
+  <button class="newchat" id="newchat">＋ New conversation</button>
+  <div class="side-label">Knowledge base</div>
+  <nav id="documents" aria-label="Knowledge base documents"></nav>
+  <div class="side-bottom">
+  <button class="navbutton" id="evalBtn">Evaluation results</button>
+  <a class="navbutton" href="/docs" target="_blank" rel="noopener">API documentation</a>
+  <p>Hiring assessment demo. Policies are from the supplied sample documents.</p></div>
+</aside>
+<main>
+<header class="top"><div><strong>Customer support assistant</strong><span class="subtitle">Answers grounded in FinBase documentation</span></div><div class="status" id="status">Connecting…</div></header>
+<section class="workspace">
+<div class="conversation" id="conversation" aria-live="polite">
+  <div class="welcome" id="welcome">
+    <div class="welcome-logo">F</div>
+    <h1>How can I help you?</h1>
+    <p>Ask a question about FinBase products, payments, or account policies. Every supported answer includes its source.</p>
+    <div class="suggestions" id="suggestions">
+      <button data-q="What is the foreclosure charge if I close my personal loan in 18 months?"><span>Personal loans</span>What are the foreclosure charges?</button>
+      <button data-q="My UPI transaction failed but money was deducted. When will I receive a refund?"><span>Payments</span>When will my failed UPI payment be refunded?</button>
+      <button data-q="What is the annual fee for the FinBase Luxe card and how can I get it waived?"><span>Credit cards</span>What is the Luxe card annual fee?</button>
+      <button data-q="What Officially Valid Documents (OVD) are accepted for KYC?"><span>Security & KYC</span>Which documents are accepted for KYC?</button>
+    </div>
+  </div>
+</div>
+<div class="composerwrap">
+<form id="askForm" class="composer">
+<label class="sr-only" for="question">Ask a policy question</label>
+<textarea rows="2" id="question" placeholder="Ask about a FinBase policy…" maxlength="600" required></textarea>
+<button type="submit" id="send" aria-label="Send question">Send</button>
+</form>
+<p class="composer-note">Do not share account numbers, PINs, passwords or other personal data. Not financial advice.</p>
+</div>
+</section>
+</main></div>
+<dialog id="evalDialog"><div class="dialog-head"><h2>RAG evaluation</h2><button id="closeEval" aria-label="Close">×</button></div><div id="evalContent"></div></dialog>
+</body></html>
